@@ -1,0 +1,6 @@
+{
+  "name": "Nexora AI",
+  "description": "One Interface. Infinite Intelligence. A modern AI chatbot powered by free OpenRouter models with real-time streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

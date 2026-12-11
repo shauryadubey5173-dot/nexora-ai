@@ -1,0 +1,209 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.45);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.35);
+}
+
+/* Highlight.js Syntax Highlighting - Light Mode */
+.hljs {
+  color: #1e293b;
+  background: transparent;
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: #64748b;
+  font-style: italic;
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: #7c3aed;
+  font-weight: 500;
+}
+
+.hljs-number,
+.hljs-literal,
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag .hljs-attr {
+  color: #0284c7;
+}
+
+.hljs-string,
+.hljs-doctag {
+  color: #059669;
+}
+
+.hljs-title,
+.hljs-section,
+.hljs-selector-id {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.hljs-type,
+.hljs-class .hljs-title {
+  color: #b45309;
+}
+
+.hljs-tag,
+.hljs-name,
+.hljs-attribute {
+  color: #4f46e5;
+}
+
+.hljs-regexp,
+.hljs-link {
+  color: #0d9488;
+}
+
+.hljs-symbol,
+.hljs-bullet {
+  color: #d97706;
+}
+
+.hljs-built_in,
+.hljs-builtin-name {
+  color: #9333ea;
+}
+
+.hljs-deletion {
+  color: #dc2626;
+  background-color: rgba(220, 38, 38, 0.08);
+}
+
+.hljs-addition {
+  color: #16a34a;
+  background-color: rgba(22, 163, 74, 0.08);
+}
+
+/* Highlight.js Syntax Highlighting - Dark Mode */
+.dark .hljs {
+  color: #e2e8f0;
+  background: transparent;
+}
+
+.dark .hljs-comment,
+.dark .hljs-quote {
+  color: #64748b;
+  font-style: italic;
+}
+
+.dark .hljs-keyword,
+.dark .hljs-selector-tag,
+.dark .hljs-subst {
+  color: #c084fc;
+  font-weight: 500;
+}
+
+.dark .hljs-number,
+.dark .hljs-literal,
+.dark .hljs-variable,
+.dark .hljs-template-variable,
+.dark .hljs-tag .hljs-attr {
+  color: #38bdf8;
+}
+
+.dark .hljs-string,
+.dark .hljs-doctag {
+  color: #34d399;
+}
+
+.dark .hljs-title,
+.dark .hljs-section,
+.dark .hljs-selector-id {
+  color: #60a5fa;
+  font-weight: 600;
+}
+
+.dark .hljs-type,
+.dark .hljs-class .hljs-title {
+  color: #fbbf24;
+}
+
+.dark .hljs-tag,
+.dark .hljs-name,
+.dark .hljs-attribute {
+  color: #818cf8;
+}
+
+.dark .hljs-regexp,
+.dark .hljs-link {
+  color: #2dd4bf;
+}
+
+.dark .hljs-symbol,
+.dark .hljs-bullet {
+  color: #f59e0b;
+}
+
+.dark .hljs-built_in,
+.dark .hljs-builtin-name {
+  color: #a78bfa;
+}
+
+.dark .hljs-deletion {
+  color: #f87171;
+  background-color: rgba(248, 113, 113, 0.12);
+}
+
+.dark .hljs-addition {
+  color: #4ade80;
+  background-color: rgba(74, 222, 128, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
